@@ -1,0 +1,53 @@
+#main {
+    background: black;
+}
+
+#title {
+    color: red;
+}
+
+#posts {
+    color: blue;
+}
+
+.links {
+    display: flex;
+}
+
+/* top left bottom right */
+.links div {
+    background: peachpuff;
+    border: 4px solid red;
+    padding: 0px 5px 0px 5px;
+    margin: 4px;
+    font-size: 24px;
+}
+
+.links .gap {
+    flex-grow: 2;
+}
+
+.post {
+    display: flex;
+    flex-direction: column;
+    background: plum;
+    width: auto;
+    height: 100;
+    margin: 0px 400px 0px 400px;
+    align-items: center;
+    justify-content: center;
+}
+
+.post li {
+    display: flex;
+    flex-direction: row;
+    background: yellow;
+    width: 600px;
+    height: 200px;
+    border: 4px solid pink;
+    padding: 5px 20px 5px 20px;
+    margin: 5px 0px 5px 0px;
+    justify-content: center;
+    align-items: center;
+    flex: 1 1 auto;
+}
